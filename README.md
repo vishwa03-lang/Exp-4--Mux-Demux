@@ -15,6 +15,7 @@ Boolean Functions
 <img width="575" height="65" alt="image" src="https://github.com/user-attachments/assets/04c2d90c-0b6b-4b35-b603-d0e10e1e4f00" />
 
 ## Design / RTL Program
+```
 // Design File: mux_demux.v
 
 module mux2to1 (
@@ -40,8 +41,10 @@ module demux1to2 (
     assign Y1 = S & D;
 
 endmodule
+```
 
 ## **Testbench Program
+```
 
 // Testbench File: tb4.v
 
@@ -92,6 +95,7 @@ module tb4;
     end
 
 endmodule
+```
 
 ## Truth Table
 
